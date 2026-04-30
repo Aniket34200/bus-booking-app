@@ -1,0 +1,26 @@
+body {
+  font-family: Arial;
+  background: linear-gradient(to right, #1e3c72, #2a5298);
+  color: white;
+}
+
+.container {
+  width: 400px;
+  margin: auto;
+  margin-top: 50px;
+  background: rgba(0,0,0,0.7);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+input, button {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+button {
+  background: #00c6ff;
+  border: none;
+  cursor: pointer;
+}
